@@ -1,0 +1,48 @@
+.result-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-lg);
+    text-align: center;
+    padding: var(--spacing-2xl);
+}
+
+.result-card-message {
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    color: var(--color-text);
+}
+
+.result-card-stats {
+    display: flex;
+    gap: var(--spacing-xl);
+}
+
+.result-card-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.result-card-stat-value {
+    font-size: var(--font-size-2xl);
+    font-weight: 700;
+}
+
+.result-card-stat-value.correct {
+    color: var(--color-success);
+}
+
+.result-card-stat-value.wrong {
+    color: var(--color-danger);
+}
+
+.result-card-stat-value.percentage {
+    color: var(--quiz-purple);
+}
+
+.result-card-stat-label {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-light);
+}

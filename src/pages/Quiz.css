@@ -1,0 +1,26 @@
+.quiz-page {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.quiz-page-actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.quiz-loading {
+    text-align: center;
+    padding: var(--spacing-2xl);
+    color: var(--color-text-light);
+}
+
+.quiz-not-found {
+    text-align: center;
+    padding: var(--spacing-2xl);
+}
+
+.quiz-not-found h2 {
+    color: var(--color-danger);
+    margin-bottom: var(--spacing-md);
+}

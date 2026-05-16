@@ -1,0 +1,16 @@
+.quiz-header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-lg);
+}
+
+.quiz-header-title {
+    font-size: var(--font-size-lg);
+    color: var(--color-text);
+}
+
+.quiz-header-info {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-light);
+}

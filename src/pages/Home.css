@@ -1,0 +1,69 @@
+.home-page {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+}
+
+.home-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-md);
+    text-align: center;
+    padding: var(--spacing-xl) 0;
+}
+
+.home-logo {
+    width: 120px;
+    height: auto;
+}
+
+.home-header h1 {
+    color: var(--quiz-purple);
+}
+
+.home-header p {
+    color: var(--color-text-light);
+    max-width: 400px;
+}
+
+.home-actions {
+    display: flex;
+    justify-content: center;
+}
+
+.home-quiz-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.home-quiz-list h2 {
+    font-size: var(--font-size-lg);
+}
+
+.home-empty {
+    text-align: center;
+    color: var(--color-text-light);
+    font-style: italic;
+    padding: var(--spacing-xl);
+}
+
+.home-quiz-card-title {
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    color: var(--color-text);
+    margin-bottom: var(--spacing-xs);
+}
+
+.home-quiz-card-description {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-light);
+    margin-bottom: var(--spacing-sm);
+}
+
+.home-quiz-card-info {
+    font-size: var(--font-size-xs);
+    color: var(--quiz-purple);
+    font-weight: 600;
+}

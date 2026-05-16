@@ -1,0 +1,17 @@
+.result-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-xl);
+    padding-top: var(--spacing-2xl);
+}
+
+.result-page-title {
+    color: var(--quiz-purple);
+    text-align: center;
+}
+
+.result-page-actions {
+    display: flex;
+    gap: var(--spacing-md);
+}

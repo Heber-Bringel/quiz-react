@@ -1,0 +1,46 @@
+.question-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    padding: var(--spacing-lg);
+    background-color: var(--color-gray-100);
+    border-radius: var(--border-radius-lg);
+}
+
+.question-form-title {
+    font-size: var(--font-size-md);
+    font-weight: 600;
+    color: var(--quiz-dark);
+}
+
+.question-form-alternatives {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.question-form-correct {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.question-form-correct label {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--quiz-dark);
+}
+
+.question-form-correct select {
+    padding: var(--spacing-sm) var(--spacing-md);
+    font-family: var(--font-family);
+    font-size: var(--font-size-md);
+    border: 2px solid var(--color-gray-200);
+    border-radius: var(--border-radius-md);
+    outline: none;
+    background-color: var(--color-white);
+}
+
+.question-form-correct select:focus {
+    border-color: var(--quiz-purple);
+}
